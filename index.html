@@ -35,6 +35,12 @@
         let cart = [];
         let total = 0;
 
+        function addToCart(name,price){
+            cart.push({name: name , price: price});
+            total = total + price;
+            updateCart();
+        }
+
         
         
     </script>
